@@ -1,0 +1,27 @@
+1. What is inferential statistics?
+Inferential statistics is used to make conclusions or predictions about a population based on sample data. It helps in decision-making under uncertainty using probability theory.
+
+2. What is hypothesis testing and its components?
+Hypothesis testing is a method to test assumptions about a population parameter using sample data. Key components include null hypothesis (H₀), alternative hypothesis (H₁), significance level (α), test statistic, and decision rule.
+
+3. Explain confidence interval and critical value.
+A confidence interval is a range of values within which the true population parameter is expected to lie with a certain confidence level (e.g., 95%). The critical value is the threshold value used to decide whether to reject the null hypothesis.
+
+4. Define p-value.
+The p-value is the probability of obtaining results at least as extreme as the observed data, assuming the null hypothesis is true. A small p-value indicates strong evidence against H₀.
+
+5. Differentiate Type I and Type II errors.
+Type I error occurs when a true null hypothesis is wrongly rejected (false positive). Type II error occurs when a false null hypothesis is not rejected (false negative).
+
+6. Brief descriptions of tests:
+
+: Z-test: Used when sample size is large (n > 30) and population variance is known.
+: T-test: Used for small samples and unknown population variance.
+: Chi-square test: Used for categorical data to test relationships or goodness of fit.
+: ANOVA: Used to compare means of three or more groups.
+
+7. What is Covariance?
+Covariance measures how two variables change together. A positive value indicates variables move in the same direction, while a negative value indicates opposite movement.
+
+8. What is Correlation?
+Correlation measures the strength and direction of the relationship between two variables, ranging from -1 to +1. It standardizes covariance for better interpretation.
